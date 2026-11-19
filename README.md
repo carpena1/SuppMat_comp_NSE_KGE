@@ -2,9 +2,9 @@
 
 ## Theoretical connections between the Nash–Sutcliffe efficiency and the Kling–Gupta Efficiency for environmental model evaluation
 
-By Axel Ritter<sup>1</sup> and Rafael Muñoz-Carpena<sup>2,\*</sup>
+By Axel Ritterand Rafael Muñoz-Carpena
 
-*Under review in Environmental Modelling & Software, June 2026*
+*Environmental Modelling & Software, 208, 107239, [doi: 10.1016/j.envsoft.2026.107239](https://doi.org/10.1016/j.envsoft.2026.107239) (2027)* 
 
 This repository contains the supplementary files with the statistics and metrics for all the datasets used for model evaluation in the manuscript (Table 1).
 
